@@ -22,3 +22,7 @@ form label{display:block;font-size:14px;margin:12px 0 4px}form input,form textar
 @media(max-width:640px){nav{display:none}.hero h1{font-size:22px}}
 
 .ban{margin:16px 0}.ban img{width:100%;border-radius:6px;display:block}.ban figcaption{font-size:12px;color:#888;margin-top:6px}
+
+.band{background:linear-gradient(90deg,rgba(10,22,45,.85),rgba(10,22,45,.3) 55%,rgba(10,22,45,0)),url(img/band.jpg) center/cover;color:#fff;padding:110px 0;min-height:360px;box-sizing:border-box}
+.band .bt{font-size:26px;font-weight:700;margin:0 0 10px;text-shadow:0 2px 10px rgba(0,0,0,.4)}.band .bs{margin:0;font-size:13px;opacity:.85}
+@media(max-width:640px){.band{padding:70px 0;min-height:240px;background-position:70% center}.band .bt{font-size:19px}.hero{background-position:center,72% center,0 0;min-height:320px;padding:80px 0}}
