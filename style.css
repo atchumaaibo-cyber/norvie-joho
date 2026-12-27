@@ -20,3 +20,5 @@ footer{background:#f7f7f7;font-size:12px;color:#777;padding:28px 0}footer .note{
 blockquote{margin:16px 0;padding:14px 18px;background:#f7f7f7;border-left:4px solid #e9c46a;font-size:14px}
 form label{display:block;font-size:14px;margin:12px 0 4px}form input,form textarea{width:100%;padding:8px;border:1px solid #ccc;font:inherit}
 @media(max-width:640px){nav{display:none}.hero h1{font-size:22px}}
+
+.ban{margin:16px 0}.ban img{width:100%;border-radius:6px;display:block}.ban figcaption{font-size:12px;color:#888;margin-top:6px}
